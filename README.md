@@ -11,6 +11,8 @@ lua ocr.lua test.jpg
 
 测试用的卡片图片 test.jpg 来源于 Tabletop Simulator 创意工坊中的 mod : [Star Trek: Captain's Chair W/ Promo Cards](https://steamcommunity.com/sharedfiles/filedetails/?id=3474332258) 
 
+![test.jpg](test.jpg)
+
 结果输出在控制台，以下是输出结果：
 
 ---
